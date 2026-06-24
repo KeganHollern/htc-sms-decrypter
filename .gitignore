@@ -1,0 +1,19 @@
+# Compiled Java
+*.class
+build/
+out/
+
+# --- NEVER commit personal data ---
+# HTC backup files and anything decrypted/parsed from them
+SD_*
+*.decrypted.txt
+*.decrypted
+messages.csv
+*.csv
+sms_*.txt
+sms_*.csv
+*_readable.txt
+
+# OS / editor cruft
+.DS_Store
+*.swp
